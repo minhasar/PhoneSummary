@@ -1,0 +1,7 @@
+build/
+*.apk
+*.idsig
+*.keystore
+*.jks
+Thumbs.db
+backup-*-packages-before-debloat.txt
